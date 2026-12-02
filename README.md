@@ -9,7 +9,7 @@ Ne všechny informace v repozitáři jsou aktuální. Před jakoukoliv změnou p
 ## Zadání
 
 1. Naklonujte tento repozitář do svého home adresáře na serveru TuX.
-2. Seznamte se se strukturou projektu.
+2. Seznamte se se strukturou projektu (zkuste příkaz `tree`).
 3. Proveďte všechny úkoly uvedené v souboru `TODO.md`.
 4. Změny **průběžně odesílejte na GitLab**.
 5. Každý splněný úkol **potvrďte samostatným commitem**.
