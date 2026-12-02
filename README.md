@@ -13,8 +13,7 @@ Ne všechny informace v repozitáři jsou aktuální. Před jakoukoliv změnou p
 3. Proveďte všechny úkoly uvedené v souboru `TODO.md`.
 4. Změny **průběžně odesílejte na GitLab**.
 5. Každý splněný úkol **potvrďte samostatným commitem**.
-6. Odešlete jej do svého školního GitLabu.
-7. Úkol 4 vytvořte na GitLabu.
+6. Úkol 4 vytvořte na GitLabu.
 
 ## Cílový stav
 
